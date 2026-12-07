@@ -6,8 +6,14 @@ fun Vicka(){
 fun Oxana(){
     println("In my case ^-^")
 }
+
+fun VikaAndOxana(){
+    println("These carrots are our now :З")
+}
+
+
 fun main(){
     Vicka()
     Oxana()
-
+    VikaAndOxana()
 }
